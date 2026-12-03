@@ -28,6 +28,22 @@
       "date": "2026-07",
       "evidence": "METHODOLOGY.md",
       "notes": "DISCLOSED: maintained by this repo's author. Self-reported via LLMprobe — reproduce before trusting. Listed on equal terms, not ranked above unverified peers."
+    },
+    {
+      "name": "11book",
+      "url": "https://11book.ai",
+      "payment": [],
+      "models": "Claude (public price list; inference availability untested)",
+      "compat": [
+        "openai"
+      ],
+      "verifiable": null,
+      "score": null,
+      "score_source": "awaiting",
+      "model_tested": null,
+      "date": null,
+      "evidence": null,
+      "notes": "DISCLOSED: operator-submitted by martinlaucnhk, whose team operates 11book and Teapot Router; AI-assisted submission. Independent paid relay, not affiliated with model vendors. OpenAI compatibility is documented, not inference-tested. Public pricing: https://11book.ai/pricing ; API docs: https://11book.ai/docs/api . Payment methods and probe compatibility are unverified; payment=[] and verifiable=null mean unknown. No liveness, latency, model provenance or no-downgrade verification was run. Model availability and features depend on the selected model and upstream channel."
     }
   ]
 }

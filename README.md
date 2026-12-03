@@ -30,6 +30,7 @@ self-reports are labeled as such; reproduce them before trusting.
 |---|---|---|---|---|---|---|
 | [OpenRouter](https://openrouter.ai) | card / crypto | 300+ | OpenAI | yes | ⏳ awaiting | — |
 | [cocodot](https://cocodot.co?utm_source=github&utm_medium=readme&utm_campaign=ai-relay-verified) | Alipay/CNY | Claude/GPT/Gemini/DeepSeek | OpenAI + Anthropic | yes | **87** · vendor self-report ⚠️ | [method](METHODOLOGY.md) |
+| [11book](https://11book.ai) (operator-submitted; AI-assisted) | paid; methods unverified | Claude (public list; untested) | OpenAI (documented) | unknown; untested | ⏳ awaiting | [pricing](https://11book.ai/pricing), [docs](https://11book.ai/docs/api); no probe run |
 | _your relay_ | … | … | … | … | submit a result → | [how](CONTRIBUTING.md) |
 
 ⚠️ **cocodot is maintained by this repo's author** (disclosed). Its score is a
